@@ -5,9 +5,9 @@
 | Module | Owner | Files |
 |---|---|---|
 | M1 – Data loading and preprocessing | Jérémie Leroy-Dubief | `src/secom.py`, `notebooks/02_data_preparation.ipynb` |
-| M2 – Baselines and evaluation framework | Aurélien Roche | `notebooks/03_baselines.ipynb` |
-| M3 – Feature selection | Jérémie Leroy-Dubief | Week 3 |
-| M4 – Models, class imbalance and decision threshold | Armand Bussolino | Week 3 |
+| M2 – Baselines and evaluation framework | Aurélien Roche | `src/evaluation.py`, `notebooks/03_baselines.ipynb`, `notebooks/06_final_evaluation.ipynb` |
+| M3 – Feature selection | Jérémie Leroy-Dubief | `notebooks/04_feature_selection.ipynb` |
+| M4 – Models, class imbalance and decision threshold | Armand Bussolino | `src/models.py`, `notebooks/05_models.ipynb` |
 
 ## Contributions by week
 

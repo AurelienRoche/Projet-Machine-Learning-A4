@@ -18,9 +18,15 @@ Open the notebooks from the `notebooks/` folder and run them in order. The data 
 | Path | Content |
 |---|---|
 | `src/secom.py` | Shared code: data loading, train/test split, leak-free preprocessing |
+| `src/evaluation.py` | Shared evaluation: CV folds, metrics, corrected t-test, threshold rule, bootstrap CIs |
+| `src/models.py` | Final model configurations (B0, B1, B1+, final model) |
 | `notebooks/01_eda.ipynb` | Week 1: exploratory data analysis |
 | `notebooks/02_data_preparation.ipynb` | Week 2: missing values, redundancy, cleaning decisions |
 | `notebooks/03_baselines.ipynb` | Week 2: B0 / B1 baselines and cleaning variants (cross-validation) |
+| `notebooks/04_feature_selection.ipynb` | Week 3: regularization and feature selection, improved baseline B1+ |
+| `notebooks/05_models.ipynb` | Week 3: random forest, gradient boosting, SVM, voting ensemble, decision threshold |
+| `notebooks/06_final_evaluation.ipynb` | Week 4: single evaluation on the test set with confidence intervals |
+| `report/` | Final report (PDF, with its editable .docx source) |
 | `ai_governance/` | Module ownership, prompt log, AI audit |
 
 ## Method rules
